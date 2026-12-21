@@ -19,7 +19,7 @@ I learn by making mistakes, figuring out why things don't work, and trying again
 - Anything and everything FOSS
 
 #### 📫 You can reach me at:
-athomas.404@protonmail.com
+athomas.404@outlook.com
 
 <!--
 **athomas-404/athomas-404** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
